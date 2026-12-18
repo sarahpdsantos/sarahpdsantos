@@ -1,20 +1,14 @@
-# Sarah Prado dos Santos 
+# Hi! I'm Sarah 👋
 
-Sou estudante de Ciência da Computação na ULBRA e Técnica em Informática.
+I'm an IT Technician and Computer Science student.
 
-Tenho interesse em desenvolvimento de software, banco de dados e desenvolvimento web.
+I'm interested in technology, software development, Artificial Intelligence, and Data Science.
 
-## Tecnologias
+💻 **Technologies:** Python, JavaScript, PHP, HTML, CSS, and MySQL.
 
-- HTML
-- CSS
-- JavaScript
-- MySQL
-- Git
-- GitHub
+🚀 **Currently:**
+- Improving my Python skills;
+- Studying AI and Data Science;
+- Building projects for my portfolio.
 
-## Atualmente
-
-- Cursando Ciência da Computação;
-- Desenvolvendo projetos para meu portfólio;
-- Estudando programação e versionamento.
+✨ Always learning, creating, and growing!
